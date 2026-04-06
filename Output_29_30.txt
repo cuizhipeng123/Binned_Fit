@@ -1,0 +1,123 @@
+FCN=-2.1171e+06 FROM HESSE     STATUS=OK
+2 CALLS        0 TOTAL
+EDM=0.00144903      ERROR MATRIX ACCURATE
+Parameter: G1_Sigma
+Value: 0.0219728
+Error: 0.000208596
+Error (Hi): 0.000208596
+Error (Lo): 0
+---------------------------------
+Parameter: G2_Sigma
+Value: 0.0173572
+Error: 0.000368029
+Error (Hi): 0.000368029
+Error (Lo): 0
+---------------------------------
+Parameter: J_Cheb_P1
+Value: -0.328989
+Error: 0.0193231
+Error (Hi): 0.0193231
+Error (Lo): 0
+---------------------------------
+Parameter: J_Cheb_P2
+Value: -0.0999996
+Error: 0.0223551
+Error (Hi): 0.0223551
+Error (Lo): 0
+---------------------------------
+Parameter: J_Mean
+Value: 3.09481
+Error: 7.01711e-05
+Error (Hi): 7.01711e-05
+Error (Lo): 0
+---------------------------------
+Parameter: J_Sigma1
+Value: 0.0141013
+Error: 0.00173786
+Error (Hi): 0.00173786
+Error (Lo): 0
+---------------------------------
+Parameter: J_Sigma2
+Value: 0.0140073
+Error: 0.00171491
+Error (Hi): 0.00171491
+Error (Lo): 0
+---------------------------------
+Parameter: Mumu_tau_Decay
+Value: 0.045827
+Error: 0.00131264
+Error (Hi): 0.00131264
+Error (Lo): 0
+---------------------------------
+Parameter: Num_J_Non_prompt
+Value: 72331.2
+Error: 335.878
+Error (Hi): 335.878
+Error (Lo): 0
+---------------------------------
+Parameter: Num_J_Prompt
+Value: 47950.1
+Error: 258.831
+Error (Hi): 258.831
+Error (Lo): 0
+---------------------------------
+Parameter: Num_MuMu_Background
+Value: 13241
+Error: 254.114
+Error (Hi): 254.114
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_JJ_Gaus_Frac
+Value: 0.314182
+Error: 0.0259404
+Error (Hi): 0.0259404
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_JJ_Gaus_Sigma1
+Value: 0.00253053
+Error: 6.45232e-05
+Error (Hi): 6.45232e-05
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_JJ_Gaus_Sigma2
+Value: 0.00128938
+Error: 2.27228e-05
+Error (Hi): 2.27228e-05
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_Mumu_Gaus_Frac
+Value: 0.830939
+Error: 0.0228602
+Error (Hi): 0.0228602
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_Mumu_Gaus_Frac2
+Value: 0.211332
+Error: 0.00864188
+Error (Hi): 0.00864188
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_Mumu_Gaus_Mean
+Value: 0.000111405
+Error: 0.000104659
+Error (Hi): 0.000104659
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_Mumu_Gaus_Sigma1
+Value: 0.00211355
+Error: 9.35706e-05
+Error (Hi): 9.35706e-05
+Error (Lo): 0
+---------------------------------
+Parameter: ctau_Mumu_Gaus_Sigma2
+Value: 0.00990522
+Error: 0.000925963
+Error (Hi): 0.000925963
+Error (Lo): 0
+---------------------------------
+Parameter: tau_Decay
+Value: 0.0358893
+Error: 0.000233511
+Error (Hi): 0.000233511
+Error (Lo): 0
+---------------------------------

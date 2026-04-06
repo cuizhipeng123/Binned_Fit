@@ -1,0 +1,170 @@
+
+Processing Fit_For_2D_J_Cross_Section_Log_Style.C...
+[#1] INFO:DataHandling -- RooTreeDataStore::loadValues(data) Skipping event #11 because Mass cannot accommodate the value 3.68669
+[#1] INFO:DataHandling -- RooTreeDataStore::loadValues(data) Skipping event #12 because Ctau cannot accommodate the value 0.15483
+[#1] INFO:DataHandling -- RooTreeDataStore::loadValues(data) Skipping event #13 because Mass cannot accommodate the value 3.7035
+[#1] INFO:DataHandling -- RooTreeDataStore::loadValues(data) Skipping event #14 because Ctau cannot accommodate the value 0.106957
+[#1] INFO:DataHandling -- RooTreeDataStore::loadValues(data) Skipping ...
+[#0] WARNING:DataHandling -- RooTreeDataStore::loadValues(data) Ignored 26810 out-of-range events
+[#0] WARNING:InputArguments -- The parameter 'ctau_Mumu_Gaus_Sigma1' with range [0, 0.01] of the RooGaussian 'ctau1_Mumu_Gaus1' exceeds the safe range of (0, inf). Advise to limit its range.
+[#0] WARNING:InputArguments -- The parameter 'ctau_Mumu_Gaus_Sigma2' with range [0, 0.1] of the RooGaussian 'ctau1_Mumu_Gaus2' exceeds the safe range of (0, inf). Advise to limit its range.
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: activating const optimization
+[#1] INFO:Eval -- RooAbsTestStatistic::initMPMode: started 4 remote server process.
+Minuit2Minimizer: Minimize with max-calls 10000 convergence for edm < 1 strategy 1
+[#1] INFO:Minimization --  The following expressions will be evaluated in cache-and-track mode: (Gauss1,Gauss2,CB1,CB2,ctau1_JJ_Gaus1,ctau1_JJ_Gaus2,lnp_pdf,BG,ctau1_Mumu_Gaus1,ctau1_Mumu_Gaus2,MumuDecay_pdf)
+[#1] INFO:Minimization --  The following expressions will be evaluated in cache-and-track mode: (Gauss1,Gauss2,CB1,CB2,ctau1_JJ_Gaus1,ctau1_JJ_Gaus2,lnp_pdf,BG,ctau1_Mumu_Gaus1,ctau1_Mumu_Gaus2,MumuDecay_pdf)
+[#1] INFO:Minimization --  The following expressions will be evaluated in cache-and-track mode: (Gauss1,Gauss2,CB1,CB2,ctau1_JJ_Gaus1,ctau1_JJ_Gaus2,lnp_pdf,BG,ctau1_Mumu_Gaus1,ctau1_Mumu_Gaus2,MumuDecay_pdf)
+[#1] INFO:Minimization --  The following expressions will be evaluated in cache-and-track mode: (Gauss1,Gauss2,CB1,CB2,ctau1_JJ_Gaus1,ctau1_JJ_Gaus2,lnp_pdf,BG,ctau1_Mumu_Gaus1,ctau1_Mumu_Gaus2,MumuDecay_pdf)
+Info in <Minuit2>: MnSeedGenerator Initial state: FCN =      -2036189.187 Edm =       107915.7322 NCalls =     93
+Info in <Minuit2>: MnSeedGenerator Negative G2 found - new state: 
+  Minimum value : -2038197.1
+  Edm           : 100059.5887
+  Internal parameters:
+   -0.08062063978
+    -0.9278359535
+    -0.3045249329
+    -0.3090145381
+    -0.1001674212
+    -0.5075070228
+    -0.5274829343
+     -1.370461484
+     -1.507540228
+     -1.507540228
+     -1.507540228
+     -8.792092504
+    -0.2437945189
+    -0.8986792948
+     0.6458506811
+    -0.9017956685
+                0
+    -0.8434628885
+     -1.143598202
+    -0.1927622036
+  Internal gradient  :
+      5412.791082
+      2038.859064
+      770.2614223
+      625.3457347
+     -85.83296917
+      517.7753649
+      504.8048084
+     -109384.5765
+      1164096.282
+      1716684.367
+      2381018.261
+     -28.98740923
+      -517.873976
+      3639.774457
+      850.2855359
+      166.9559785
+      191.0224294
+     -630.5153801
+     -6270.870186
+     -8936.499076
+  Internal covariance matrix:
+  0.00013613077              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0
+              0  0.00023501923              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0
+              0              0  0.00048391802              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0
+              0              0              0   0.0072054765              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0
+              0              0              0              0  0.00041551243              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0
+              0              0              0              0              0   0.0066752397              0              0              0              0              0              0              0              0              0              0              0              0              0              0
+              0              0              0              0              0              0   0.0066223843              0              0              0              0              0              0              0              0              0              0              0              0              0
+              0              0              0              0              0              0              0  1.9419862e-06              0              0              0              0              0              0              0              0              0              0              0              0
+              0              0              0              0              0              0              0              0  2.8767338e-08              0              0              0              0              0              0              0              0              0              0              0
+              0              0              0              0              0              0              0              0              0  3.0884296e-08              0              0              0              0              0              0              0              0              0              0
+              0              0              0              0              0              0              0              0              0              0  4.0309536e-08              0              0              0              0              0              0              0              0              0
+              0              0              0              0              0              0              0              0              0              0              0   0.0012054008              0              0              0              0              0              0              0              0
+              0              0              0              0              0              0              0              0              0              0              0              0  0.00059250082              0              0              0              0              0              0              0
+              0              0              0              0              0              0              0              0              0              0              0              0              0  2.2232197e-05              0              0              0              0              0              0
+              0              0              0              0              0              0              0              0              0              0              0              0              0              0   0.0018141356              0              0              0              0              0
+              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0  0.00054918261              0              0              0              0
+              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0   0.0043443299              0              0              0
+              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0  0.00094673193              0              0
+              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0  2.4836675e-05              0
+              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0              0  4.5517023e-05
+Info in <Minuit2>: VariableMetricBuilder Start iterating until Edm is < 0.001 with call limit = 10000
+Info in <Minuit2>: VariableMetricBuilder    0 - FCN =        -2038197.1 Edm =       100059.5887 NCalls =    197
+Info in <Minuit2>: VariableMetricBuilder    1 - FCN =       -2114969.71 Edm =       3037.775299 NCalls =    261
+Info in <Minuit2>: VariableMetricBuilder    2 - FCN =      -2116585.881 Edm =       654.5616358 NCalls =    311
+Info in <Minuit2>: VariableMetricBuilder    3 - FCN =      -2117197.153 Edm =       286.7316993 NCalls =    359
+Info in <Minuit2>: VariableMetricBuilder    4 - FCN =      -2117300.731 Edm =        204.394916 NCalls =    403
+Info in <Minuit2>: VariableMetricBuilder    5 - FCN =      -2117580.612 Edm =       74.09161911 NCalls =    449
+Info in <Minuit2>: VariableMetricBuilder    6 - FCN =      -2117673.727 Edm =       28.85023335 NCalls =    491
+Info in <Minuit2>: VariableMetricBuilder    7 - FCN =      -2117726.518 Edm =        20.0467222 NCalls =    533
+Info in <Minuit2>: VariableMetricBuilder    8 - FCN =      -2117769.054 Edm =       7.615068009 NCalls =    577
+Info in <Minuit2>: VariableMetricBuilder    9 - FCN =      -2117781.417 Edm =       10.63867385 NCalls =    619
+Info in <Minuit2>: VariableMetricBuilder   10 - FCN =      -2117795.882 Edm =        6.72060204 NCalls =    662
+Info in <Minuit2>: VariableMetricBuilder   11 - FCN =      -2117805.888 Edm =       3.359469527 NCalls =    704
+Info in <Minuit2>: VariableMetricBuilder   12 - FCN =      -2117814.695 Edm =        2.24552661 NCalls =    746
+Info in <Minuit2>: VariableMetricBuilder   13 - FCN =       -2117817.85 Edm =      0.5349991833 NCalls =    788
+Info in <Minuit2>: VariableMetricBuilder   14 - FCN =      -2117818.781 Edm =      0.4792168284 NCalls =    831
+Info in <Minuit2>: VariableMetricBuilder   15 - FCN =       -2117819.82 Edm =      0.3546809649 NCalls =    873
+Info in <Minuit2>: VariableMetricBuilder   16 - FCN =      -2117820.238 Edm =     0.04186375103 NCalls =    915
+Info in <Minuit2>: VariableMetricBuilder   17 - FCN =      -2117820.291 Edm =     0.01981809198 NCalls =    957
+Info in <Minuit2>: VariableMetricBuilder   18 - FCN =      -2117820.344 Edm =     0.04591363296 NCalls =   1000
+Info in <Minuit2>: VariableMetricBuilder   19 - FCN =      -2117820.413 Edm =     0.03447839628 NCalls =   1043
+Info in <Minuit2>: VariableMetricBuilder   20 - FCN =      -2117820.516 Edm =    0.009229109432 NCalls =   1086
+Info in <Minuit2>: VariableMetricBuilder   21 - FCN =      -2117820.536 Edm =    0.008153664712 NCalls =   1129
+Info in <Minuit2>: VariableMetricBuilder   22 - FCN =      -2117820.556 Edm =    0.004403455187 NCalls =   1172
+Info in <Minuit2>: VariableMetricBuilder   23 - FCN =      -2117820.564 Edm =    0.001738073562 NCalls =   1215
+Info in <Minuit2>: VariableMetricBuilder   24 - FCN =      -2117820.571 Edm =    0.002937442582 NCalls =   1258
+Info in <Minuit2>: VariableMetricBuilder   25 - FCN =      -2117820.584 Edm =    0.001625688628 NCalls =   1301
+Info in <Minuit2>: VariableMetricBuilder   26 - FCN =      -2117820.585 Edm =   0.0005138396872 NCalls =   1343
+Info in <Minuit2>: VariableMetricBuilder After Hessian
+Info in <Minuit2>: VariableMetricBuilder   27 - FCN =      -2117820.585 Edm =    0.002357935965 NCalls =   1648
+Warning in <Minuit2>: VariableMetricBuilder Reached machine accuracy limit; Edm 0.00235794 is smaller than machine limit 0.126232 while 0.001 was requested
+Minuit2Minimizer : Valid minimum - status = 0
+FVAL  = -2117820.58474782435
+Edm   = 0.0023579359645342331
+Nfcn  = 1648
+G1_Sigma	  = 0.0219482	 +/-  0.000211848	(limited)
+G2_Sigma	  = 0.0173662	 +/-  0.000378381	(limited)
+J_Cheb_P1	  = -0.329676	 +/-  0.019672	(limited)
+J_Cheb_P2	  = -0.0999991	 +/-  0.0232668	(limited)
+J_Mean	  = 3.09482	 +/-  7.14363e-05	(limited)
+J_Sigma1	  = 0.0137463	 +/-  0.0026282	(limited)
+J_Sigma2	  = 0.0143388	 +/-  0.00292111	(limited)
+Mumu_tau_Decay	  = 0.0458646	 +/-  0.00130469	(limited)
+Num_J_Non_prompt	  = 72348.2	 +/-  338.193	(limited)
+Num_J_Prompt	  = 47923.3	 +/-  258.849	(limited)
+Num_MuMu_Background	  = 13253.2	 +/-  260.063	(limited)
+ctau_JJ_Gaus_Frac	  = 0.333568	 +/-  0.0240743	(limited)
+ctau_JJ_Gaus_Sigma1	  = 0.0024722	 +/-  5.62134e-05	(limited)
+ctau_JJ_Gaus_Sigma2	  = 0.00123924	 +/-  2.17201e-05	(limited)
+ctau_Mumu_Gaus_Frac	  = 0.830226	 +/-  0.0211262	(limited)
+ctau_Mumu_Gaus_Frac2	  = 0.212742	 +/-  0.00838414	(limited)
+ctau_Mumu_Gaus_Mean	  = 0.000136109	 +/-  0.000100988	(limited)
+ctau_Mumu_Gaus_Sigma1	  = 0.00208538	 +/-  8.99232e-05	(limited)
+ctau_Mumu_Gaus_Sigma2	  = 0.00987119	 +/-  0.000843367	(limited)
+tau_Decay	  = 0.0358778	 +/-  0.000232634	(limited)
+Info in <Minuit2>: Minuit2Minimizer::Hesse Using max-calls 10000
+Info in <Minuit2>: Minuit2Minimizer::Hesse Hesse is valid - matrix is accurate
+[#1] INFO:Minimization -- RooAbsMinimizerFcn::setOptimizeConst: deactivating const optimization
+=== 拟合质量检查 ===
+EDM: 0.00344302
+Status: 0
+Covariance Quality: 3
+拟合质量未达标：
+  - EDM (0.00344302) >= 0.001
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Mass integrates over variables (Ctau)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) directly selected PDF components: (PDF_J_Prompt)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) indirectly selected PDF components: (Signal,DoubleGauss,Gauss1,Gauss2,SignalCB,CB1,CB2,lpr_pdf,ctau1_JJ_Gaus1,ctau1_JJ_Gaus2)
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Mass integrates over variables (Ctau)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) directly selected PDF components: (PDF_J_Non_prompt)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) indirectly selected PDF components: (Signal,DoubleGauss,Gauss1,Gauss2,SignalCB,CB1,CB2,lnp_pdf,gmsum_7,gm1_7,gm2_7,gmsum_7_conv_exp(-@0/@1)_Ctau_tau_Decay_[lnp_pdf],gm1_7_conv_exp(-@0/@1)_Ctau_tau_Decay_[lnp_pdf],gm2_7_conv_exp(-@0/@1)_Ctau_tau_Decay_[lnp_pdf])
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Mass integrates over variables (Ctau)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) directly selected PDF components: (PDF_MuMu_Background)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) indirectly selected PDF components: (BG,lbkg_pdf,Mumu_pr_pdf,ctau1_Mumu_Gaus1,ctau1_Mumu_Gaus2,MumuDecay_pdf,Mumu_gmsum_7,Mumu_gm1_7,Mumu_gm2_7,Mumu_gmsum_7_conv_exp(-@0/@1)_Ctau_Mumu_tau_Decay_[MumuDecay_pdf],Mumu_gm1_7_conv_exp(-@0/@1)_Ctau_Mumu_tau_Decay_[MumuDecay_pdf],Mumu_gm2_7_conv_exp(-@0/@1)_Ctau_Mumu_tau_Decay_[MumuDecay_pdf])
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Mass integrates over variables (Ctau)
+Info in <TCanvas::Print>: png file J_Mass_29_30.png has been created
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Ctau integrates over variables (Mass)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) directly selected PDF components: (lpr_pdf)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) indirectly selected PDF components: (ctau1_JJ_Gaus1,ctau1_JJ_Gaus2,PDF_J_Prompt)
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Ctau integrates over variables (Mass)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) directly selected PDF components: (lnp_pdf)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) indirectly selected PDF components: (gmsum_7,gm1_7,gm2_7,gmsum_7_conv_exp(-@0/@1)_Ctau_tau_Decay_[lnp_pdf],gm1_7_conv_exp(-@0/@1)_Ctau_tau_Decay_[lnp_pdf],gm2_7_conv_exp(-@0/@1)_Ctau_tau_Decay_[lnp_pdf],PDF_J_Non_prompt)
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Ctau integrates over variables (Mass)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) directly selected PDF components: (lbkg_pdf)
+[#1] INFO:Plotting -- RooAbsPdf::plotOn(Total_PDF) indirectly selected PDF components: (Mumu_pr_pdf,ctau1_Mumu_Gaus1,ctau1_Mumu_Gaus2,MumuDecay_pdf,Mumu_gmsum_7,Mumu_gm1_7,Mumu_gm2_7,Mumu_gmsum_7_conv_exp(-@0/@1)_Ctau_Mumu_tau_Decay_[MumuDecay_pdf],Mumu_gm1_7_conv_exp(-@0/@1)_Ctau_Mumu_tau_Decay_[MumuDecay_pdf],Mumu_gm2_7_conv_exp(-@0/@1)_Ctau_Mumu_tau_Decay_[MumuDecay_pdf],PDF_MuMu_Background)
+[#1] INFO:Plotting -- RooAbsReal::plotOn(Total_PDF) plot on Ctau integrates over variables (Mass)
+Info in <TCanvas::Print>: png file J_Ctau_29_30.png has been created
